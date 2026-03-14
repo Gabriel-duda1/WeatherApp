@@ -45,7 +45,7 @@ class RegisterActivity : ComponentActivity() {
             WeatherAppTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     RegisterPage(
-                        modifier = Modifier.padding(innerPadding)
+                          modifier = Modifier.padding(innerPadding)
                     )
                 }
             }
